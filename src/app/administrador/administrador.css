@@ -1,0 +1,9 @@
+.active {
+    background-color: #fa4141;
+}
+
+.nav {
+    display: flex;
+    gap: 10px;
+}
+    
